@@ -29,9 +29,22 @@ export const useAuthStore = defineStore('auth', () => {
     return permissions.value.includes(permission)
   }
 
+  /** User can access a module if they have * or any permission for that module (e.g. leave-management.create). */
+  function hasModuleAccess(moduleId) {
+    if (!permissions.value?.length) return true
+    if (permissions.value.includes('*')) return true
+    return permissions.value.some(
+      (p) => p === moduleId || (typeof p === 'string' && p.startsWith(moduleId + '.'))
+    )
+  }
+
   function hasAnyPermission(permissionList) {
     if (!Array.isArray(permissionList) || !permissionList.length) return true
-    return permissionList.some((p) => hasPermission(p))
+    return permissionList.some((p) => {
+      if (typeof p !== 'string') return false
+      if (p.includes('.')) return hasPermission(p)
+      return hasModuleAccess(p)
+    })
   }
 
   async function login(credentials) {
@@ -84,6 +97,7 @@ export const useAuthStore = defineStore('auth', () => {
     userPermissions,
     setAuth,
     hasPermission,
+    hasModuleAccess,
     hasAnyPermission,
     login,
     logout,

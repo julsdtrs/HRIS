@@ -1,172 +1,172 @@
 [
   {"id":"dashboard","label":"Dashboard","icon":"📊","route":"dashboard","permissions":["dashboard","*"],"children":[]},
-  {"id":"employee-management","label":"Employee Management","icon":"👤","permissions":["employee.view","*"],"children":[
-    {"id":"employee-master","label":"Employee Master List","route":"employee-master","permissions":["employee.view","*"]},
-    {"id":"employee-add-edit","label":"Add / Edit Employee","route":"employee-add-edit","permissions":["employee.create","*"]},
-    {"id":"employee-profile","label":"Employee Profile","route":"employee-profile","permissions":["employee.view","*"]},
-    {"id":"employment-history","label":"Employment History","route":"employment-history","permissions":["employee.view","*"]},
-    {"id":"contract-details","label":"Contract Details","route":"contract-details","permissions":["employee.view","*"]},
-    {"id":"job-assignments","label":"Job Assignments","route":"job-assignments","permissions":["employee.view","*"]},
-    {"id":"employee-documents","label":"Employee Documents","route":"employee-documents","permissions":["employee.view","*"]},
-    {"id":"employee-status","label":"Employee Status","route":"employee-status","permissions":["employee.view","*"]},
-    {"id":"org-company","label":"Company Setup","route":"org-company","permissions":["org.view","*"]},
-    {"id":"org-branches","label":"Branches / Locations","route":"org-branches","permissions":["org.view","*"]},
-    {"id":"org-departments","label":"Departments","route":"org-departments","permissions":["org.view","*"]},
-    {"id":"org-divisions","label":"Divisions","route":"org-divisions","permissions":["org.view","*"]},
-    {"id":"org-positions","label":"Positions","route":"org-positions","permissions":["org.view","*"]},
-    {"id":"org-reporting","label":"Reporting Lines","route":"org-reporting","permissions":["org.view","*"]},
-    {"id":"org-chart","label":"Organizational Chart","route":"org-chart","permissions":["org.view","*"]}
+  {"id":"employee-management","label":"Employee Management","icon":"👤","permissions":["employee-management","*"],"children":[
+    {"id":"employee-master","label":"Employee Master List","route":"employee-master","permissions":["employee-master","employee-management","*"]},
+    {"id":"employee-add-edit","label":"Add / Edit Employee","route":"employee-add-edit","permissions":["employee-add-edit","employee-management","*"]},
+    {"id":"employee-profile","label":"Employee Profile","route":"employee-profile","permissions":["employee-profile","employee-management","*"]},
+    {"id":"employment-history","label":"Employment History","route":"employment-history","permissions":["employment-history","employee-management","*"]},
+    {"id":"contract-details","label":"Contract Details","route":"contract-details","permissions":["contract-details","employee-management","*"]},
+    {"id":"job-assignments","label":"Job Assignments","route":"job-assignments","permissions":["job-assignments","employee-management","*"]},
+    {"id":"employee-documents","label":"Employee Documents","route":"employee-documents","permissions":["employee-documents","employee-management","*"]},
+    {"id":"employee-status","label":"Employee Status","route":"employee-status","permissions":["employee-status","employee-management","*"]},
+    {"id":"org-company","label":"Company Setup","route":"org-company","permissions":["org-company","employee-management","*"]},
+    {"id":"org-branches","label":"Branches / Locations","route":"org-branches","permissions":["org-branches","employee-management","*"]},
+    {"id":"org-departments","label":"Departments","route":"org-departments","permissions":["org-departments","employee-management","*"]},
+    {"id":"org-divisions","label":"Divisions","route":"org-divisions","permissions":["org-divisions","employee-management","*"]},
+    {"id":"org-positions","label":"Positions","route":"org-positions","permissions":["org-positions","employee-management","*"]},
+    {"id":"org-reporting","label":"Reporting Lines","route":"org-reporting","permissions":["org-reporting","employee-management","*"]},
+    {"id":"org-chart","label":"Organizational Chart","route":"org-chart","permissions":["org-chart","employee-management","*"]}
   ]},
-  {"id":"time-attendance","label":"Time & Attendance","icon":"⏱️","permissions":["attendance.view","*"],"children":[
-    {"id":"dtr","label":"Daily Time Records (DTR)","route":"dtr","permissions":["attendance.view","*"]},
-    {"id":"clock-in-out","label":"Clock-In / Clock-Out","route":"clock-in-out","permissions":["attendance.view","*"]},
-    {"id":"shift-scheduling","label":"Shift Scheduling","route":"shift-scheduling","permissions":["attendance.manage","*"]},
-    {"id":"rest-day","label":"Rest Day Setup","route":"rest-day","permissions":["attendance.manage","*"]},
-    {"id":"overtime-requests","label":"Overtime Requests","route":"overtime-requests","permissions":["attendance.view","*"]},
-    {"id":"undertime-logs","label":"Undertime Logs","route":"undertime-logs","permissions":["attendance.view","*"]},
-    {"id":"night-diff","label":"Night Differential","route":"night-diff","permissions":["attendance.view","*"]},
-    {"id":"holiday-work","label":"Holiday Work Tracking","route":"holiday-work","permissions":["attendance.view","*"]},
-    {"id":"attendance-adjustments","label":"Attendance Adjustments","route":"attendance-adjustments","permissions":["attendance.manage","*"]},
-    {"id":"attendance-reports","label":"Attendance Reports","route":"attendance-reports","permissions":["attendance.view","*"]}
+  {"id":"time-attendance","label":"Time & Attendance","icon":"⏱️","permissions":["time-attendance","*"],"children":[
+    {"id":"dtr","label":"Daily Time Records (DTR)","route":"dtr","permissions":["dtr","time-attendance","*"]},
+    {"id":"clock-in-out","label":"Clock-In / Clock-Out","route":"clock-in-out","permissions":["clock-in-out","time-attendance","*"]},
+    {"id":"shift-scheduling","label":"Shift Scheduling","route":"shift-scheduling","permissions":["shift-scheduling","time-attendance","*"]},
+    {"id":"rest-day","label":"Rest Day Setup","route":"rest-day","permissions":["rest-day","time-attendance","*"]},
+    {"id":"overtime-requests","label":"Overtime Requests","route":"overtime-requests","permissions":["overtime-requests","time-attendance","*"]},
+    {"id":"undertime-logs","label":"Undertime Logs","route":"undertime-logs","permissions":["undertime-logs","time-attendance","*"]},
+    {"id":"night-diff","label":"Night Differential","route":"night-diff","permissions":["night-diff","time-attendance","*"]},
+    {"id":"holiday-work","label":"Holiday Work Tracking","route":"holiday-work","permissions":["holiday-work","time-attendance","*"]},
+    {"id":"attendance-adjustments","label":"Attendance Adjustments","route":"attendance-adjustments","permissions":["attendance-adjustments","time-attendance","*"]},
+    {"id":"attendance-reports","label":"Attendance Reports","route":"attendance-reports","permissions":["attendance-reports","time-attendance","*"]}
   ]},
-  {"id":"leave-management","label":"Leave Management","icon":"🗓️","permissions":["leave.view","*"],"children":[
-    {"id":"leave-types","label":"Leave Types","route":"leave-types","permissions":["leave.manage","*"]},
-    {"id":"leave-credits","label":"Leave Credits Setup","route":"leave-credits","permissions":["leave.manage","*"]},
-    {"id":"leave-application","label":"Leave Application","route":"leave-application","permissions":["leave.view","*"]},
-    {"id":"leave-approval","label":"Leave Approval Workflow","route":"leave-approval","permissions":["leave.approve","*"]},
-    {"id":"leave-calendar","label":"Leave Calendar","route":"leave-calendar","permissions":["leave.view","*"]},
-    {"id":"leave-conversion","label":"Leave Conversion (to cash)","route":"leave-conversion","permissions":["leave.manage","*"]},
-    {"id":"leave-balance-reports","label":"Leave Balance Reports","route":"leave-balance-reports","permissions":["leave.view","*"]}
+  {"id":"leave-management","label":"Leave Management","icon":"🗓️","permissions":["leave-management","*"],"children":[
+    {"id":"leave-types","label":"Leave Types","route":"leave-types","permissions":["leave-types","leave-management","*"]},
+    {"id":"leave-credits","label":"Leave Credits Setup","route":"leave-credits","permissions":["leave-credits","leave-management","*"]},
+    {"id":"leave-application","label":"Leave Application","route":"leave-application","permissions":["leave-application","leave-management","*"]},
+    {"id":"leave-approval","label":"Leave Approval Workflow","route":"leave-approval","permissions":["leave-approval","leave-management","*"]},
+    {"id":"leave-calendar","label":"Leave Calendar","route":"leave-calendar","permissions":["leave-calendar","leave-management","*"]},
+    {"id":"leave-conversion","label":"Leave Conversion (to cash)","route":"leave-conversion","permissions":["leave-conversion","leave-management","*"]},
+    {"id":"leave-balance-reports","label":"Leave Balance Reports","route":"leave-balance-reports","permissions":["leave-balance-reports","leave-management","*"]}
   ]},
-  {"id":"payroll","label":"Payroll Management","icon":"💰","permissions":["payroll.view","*"],"children":[
-    {"id":"payroll-period","label":"Payroll Period Setup","route":"payroll-period","permissions":["payroll.manage","*"]},
-    {"id":"salary-structure","label":"Salary Structure","route":"salary-structure","permissions":["payroll.manage","*"]},
-    {"id":"earnings-allowances","label":"Earnings & Allowances","route":"earnings-allowances","permissions":["payroll.manage","*"]},
-    {"id":"deductions","label":"Deductions","route":"deductions","permissions":["payroll.manage","*"]},
-    {"id":"overtime-comp","label":"Overtime Computation","route":"overtime-comp","permissions":["payroll.manage","*"]},
-    {"id":"night-diff-comp","label":"Night Diff Computation","route":"night-diff-comp","permissions":["payroll.manage","*"]},
-    {"id":"payroll-generation","label":"Payroll Generation","route":"payroll-generation","permissions":["payroll.manage","*"]},
-    {"id":"payroll-approval","label":"Payroll Approval","route":"payroll-approval","permissions":["payroll.approve","*"]},
-    {"id":"payslip-generation","label":"Payslip Generation","route":"payslip-generation","permissions":["payroll.manage","*"]},
-    {"id":"sss","label":"SSS","route":"sss","permissions":["payroll.manage","*"]},
-    {"id":"philhealth","label":"PhilHealth","route":"philhealth","permissions":["payroll.manage","*"]},
-    {"id":"pagibig","label":"Pag-IBIG","route":"pagibig","permissions":["payroll.manage","*"]},
-    {"id":"wht","label":"Withholding Tax","route":"wht","permissions":["payroll.manage","*"]},
-    {"id":"13th-month","label":"13th Month Pay","route":"13th-month","permissions":["payroll.manage","*"]},
-    {"id":"final-pay","label":"Final Pay / Back Pay","route":"final-pay","permissions":["payroll.manage","*"]},
-    {"id":"payroll-register","label":"Payroll Register","route":"payroll-register","permissions":["payroll.view","*"]},
-    {"id":"payslip-reports","label":"Payslip Reports","route":"payslip-reports","permissions":["payroll.view","*"]},
-    {"id":"contribution-reports","label":"Contribution Reports","route":"contribution-reports","permissions":["payroll.view","*"]},
-    {"id":"bank-files","label":"Bank Files (ATM Upload)","route":"bank-files","permissions":["payroll.manage","*"]},
-    {"id":"bir-alphalist","label":"BIR Alphalist","route":"bir-alphalist","permissions":["payroll.view","*"]}
+  {"id":"payroll","label":"Payroll Management","icon":"💰","permissions":["payroll","*"],"children":[
+    {"id":"payroll-period","label":"Payroll Period Setup","route":"payroll-period","permissions":["payroll-period","payroll","*"]},
+    {"id":"salary-structure","label":"Salary Structure","route":"salary-structure","permissions":["salary-structure","payroll","*"]},
+    {"id":"earnings-allowances","label":"Earnings & Allowances","route":"earnings-allowances","permissions":["earnings-allowances","payroll","*"]},
+    {"id":"deductions","label":"Deductions","route":"deductions","permissions":["deductions","payroll","*"]},
+    {"id":"overtime-comp","label":"Overtime Computation","route":"overtime-comp","permissions":["overtime-comp","payroll","*"]},
+    {"id":"night-diff-comp","label":"Night Diff Computation","route":"night-diff-comp","permissions":["night-diff-comp","payroll","*"]},
+    {"id":"payroll-generation","label":"Payroll Generation","route":"payroll-generation","permissions":["payroll-generation","payroll","*"]},
+    {"id":"payroll-approval","label":"Payroll Approval","route":"payroll-approval","permissions":["payroll-approval","payroll","*"]},
+    {"id":"payslip-generation","label":"Payslip Generation","route":"payslip-generation","permissions":["payslip-generation","payroll","*"]},
+    {"id":"sss","label":"SSS","route":"sss","permissions":["sss","payroll","*"]},
+    {"id":"philhealth","label":"PhilHealth","route":"philhealth","permissions":["philhealth","payroll","*"]},
+    {"id":"pagibig","label":"Pag-IBIG","route":"pagibig","permissions":["pagibig","payroll","*"]},
+    {"id":"wht","label":"Withholding Tax","route":"wht","permissions":["wht","payroll","*"]},
+    {"id":"13th-month","label":"13th Month Pay","route":"13th-month","permissions":["13th-month","payroll","*"]},
+    {"id":"final-pay","label":"Final Pay / Back Pay","route":"final-pay","permissions":["final-pay","payroll","*"]},
+    {"id":"payroll-register","label":"Payroll Register","route":"payroll-register","permissions":["payroll-register","payroll","*"]},
+    {"id":"payslip-reports","label":"Payslip Reports","route":"payslip-reports","permissions":["payslip-reports","payroll","*"]},
+    {"id":"contribution-reports","label":"Contribution Reports","route":"contribution-reports","permissions":["contribution-reports","payroll","*"]},
+    {"id":"bank-files","label":"Bank Files (ATM Upload)","route":"bank-files","permissions":["bank-files","payroll","*"]},
+    {"id":"bir-alphalist","label":"BIR Alphalist","route":"bir-alphalist","permissions":["bir-alphalist","payroll","*"]}
   ]},
-  {"id":"performance","label":"Performance Management","icon":"📊","permissions":["performance.view","*"],"children":[
-    {"id":"kpi-setup","label":"KPI Setup","route":"kpi-setup","permissions":["performance.manage","*"]},
-    {"id":"perf-forms","label":"Performance Evaluation Forms","route":"perf-forms","permissions":["performance.view","*"]},
-    {"id":"self-assessment","label":"Employee Self-Assessment","route":"self-assessment","permissions":["performance.view","*"]},
-    {"id":"manager-review","label":"Manager Review","route":"manager-review","permissions":["performance.review","*"]},
-    {"id":"feedback-360","label":"360-Degree Feedback","route":"feedback-360","permissions":["performance.view","*"]},
-    {"id":"perf-rating","label":"Performance Rating","route":"perf-rating","permissions":["performance.manage","*"]},
-    {"id":"perf-history","label":"Performance History","route":"perf-history","permissions":["performance.view","*"]},
-    {"id":"promotion-rec","label":"Promotion Recommendations","route":"promotion-rec","permissions":["performance.manage","*"]}
+  {"id":"performance","label":"Performance Management","icon":"📊","permissions":["performance","*"],"children":[
+    {"id":"kpi-setup","label":"KPI Setup","route":"kpi-setup","permissions":["kpi-setup","performance","*"]},
+    {"id":"perf-forms","label":"Performance Evaluation Forms","route":"perf-forms","permissions":["perf-forms","performance","*"]},
+    {"id":"self-assessment","label":"Employee Self-Assessment","route":"self-assessment","permissions":["self-assessment","performance","*"]},
+    {"id":"manager-review","label":"Manager Review","route":"manager-review","permissions":["manager-review","performance","*"]},
+    {"id":"feedback-360","label":"360-Degree Feedback","route":"feedback-360","permissions":["feedback-360","performance","*"]},
+    {"id":"perf-rating","label":"Performance Rating","route":"perf-rating","permissions":["perf-rating","performance","*"]},
+    {"id":"perf-history","label":"Performance History","route":"perf-history","permissions":["perf-history","performance","*"]},
+    {"id":"promotion-rec","label":"Promotion Recommendations","route":"promotion-rec","permissions":["promotion-rec","performance","*"]}
   ]},
-  {"id":"training","label":"Training & Development","icon":"🎓","permissions":["training.view","*"],"children":[
-    {"id":"training-programs","label":"Training Programs","route":"training-programs","permissions":["training.manage","*"]},
-    {"id":"training-calendar","label":"Training Calendar","route":"training-calendar","permissions":["training.view","*"]},
-    {"id":"training-requests","label":"Training Requests","route":"training-requests","permissions":["training.view","*"]},
-    {"id":"training-attendance","label":"Training Attendance","route":"training-attendance","permissions":["training.view","*"]},
-    {"id":"training-eval","label":"Training Evaluation","route":"training-eval","permissions":["training.view","*"]},
-    {"id":"certifications","label":"Certifications","route":"certifications","permissions":["training.view","*"]},
-    {"id":"skills-matrix","label":"Skills Matrix","route":"skills-matrix","permissions":["training.view","*"]}
+  {"id":"training","label":"Training & Development","icon":"🎓","permissions":["training","*"],"children":[
+    {"id":"training-programs","label":"Training Programs","route":"training-programs","permissions":["training-programs","training","*"]},
+    {"id":"training-calendar","label":"Training Calendar","route":"training-calendar","permissions":["training-calendar","training","*"]},
+    {"id":"training-requests","label":"Training Requests","route":"training-requests","permissions":["training-requests","training","*"]},
+    {"id":"training-attendance","label":"Training Attendance","route":"training-attendance","permissions":["training-attendance","training","*"]},
+    {"id":"training-eval","label":"Training Evaluation","route":"training-eval","permissions":["training-eval","training","*"]},
+    {"id":"certifications","label":"Certifications","route":"certifications","permissions":["certifications","training","*"]},
+    {"id":"skills-matrix","label":"Skills Matrix","route":"skills-matrix","permissions":["skills-matrix","training","*"]}
   ]},
-  {"id":"recruitment","label":"Recruitment & Onboarding","icon":"🧑‍💼","permissions":["recruitment.view","*"],"children":[
-    {"id":"job-posting","label":"Job Posting","route":"job-posting","permissions":["recruitment.manage","*"]},
-    {"id":"applicant-tracking","label":"Applicant Tracking","route":"applicant-tracking","permissions":["recruitment.view","*"]},
-    {"id":"interview-scheduling","label":"Interview Scheduling","route":"interview-scheduling","permissions":["recruitment.view","*"]},
-    {"id":"applicant-eval","label":"Applicant Evaluation","route":"applicant-eval","permissions":["recruitment.view","*"]},
-    {"id":"job-offers","label":"Job Offers","route":"job-offers","permissions":["recruitment.manage","*"]},
-    {"id":"pre-employment","label":"Pre-Employment Checklist","route":"pre-employment","permissions":["recruitment.view","*"]},
-    {"id":"document-submission","label":"Document Submission","route":"document-submission","permissions":["recruitment.view","*"]},
-    {"id":"orientation","label":"Orientation Schedule","route":"orientation","permissions":["recruitment.view","*"]},
-    {"id":"probation","label":"Probation Tracking","route":"probation","permissions":["recruitment.view","*"]}
+  {"id":"recruitment","label":"Recruitment & Onboarding","icon":"🧑‍💼","permissions":["recruitment","*"],"children":[
+    {"id":"job-posting","label":"Job Posting","route":"job-posting","permissions":["job-posting","recruitment","*"]},
+    {"id":"applicant-tracking","label":"Applicant Tracking","route":"applicant-tracking","permissions":["applicant-tracking","recruitment","*"]},
+    {"id":"interview-scheduling","label":"Interview Scheduling","route":"interview-scheduling","permissions":["interview-scheduling","recruitment","*"]},
+    {"id":"applicant-eval","label":"Applicant Evaluation","route":"applicant-eval","permissions":["applicant-eval","recruitment","*"]},
+    {"id":"job-offers","label":"Job Offers","route":"job-offers","permissions":["job-offers","recruitment","*"]},
+    {"id":"pre-employment","label":"Pre-Employment Checklist","route":"pre-employment","permissions":["pre-employment","recruitment","*"]},
+    {"id":"document-submission","label":"Document Submission","route":"document-submission","permissions":["document-submission","recruitment","*"]},
+    {"id":"orientation","label":"Orientation Schedule","route":"orientation","permissions":["orientation","recruitment","*"]},
+    {"id":"probation","label":"Probation Tracking","route":"probation","permissions":["probation","recruitment","*"]}
   ]},
-  {"id":"discipline","label":"Discipline & Grievance","icon":"⚠️","permissions":["discipline.view","*"],"children":[
-    {"id":"incident-reports","label":"Incident Reports","route":"incident-reports","permissions":["discipline.view","*"]},
-    {"id":"disciplinary-actions","label":"Disciplinary Actions","route":"disciplinary-actions","permissions":["discipline.manage","*"]},
-    {"id":"written-warnings","label":"Written Warnings","route":"written-warnings","permissions":["discipline.view","*"]},
-    {"id":"suspension","label":"Suspension Records","route":"suspension","permissions":["discipline.view","*"]},
-    {"id":"termination","label":"Termination Records","route":"termination","permissions":["discipline.manage","*"]},
-    {"id":"case-history","label":"Case History","route":"case-history","permissions":["discipline.view","*"]},
-    {"id":"grievance","label":"Grievance Management","route":"grievance","permissions":["discipline.view","*"]}
+  {"id":"discipline","label":"Discipline & Grievance","icon":"⚠️","permissions":["discipline","*"],"children":[
+    {"id":"incident-reports","label":"Incident Reports","route":"incident-reports","permissions":["incident-reports","discipline","*"]},
+    {"id":"disciplinary-actions","label":"Disciplinary Actions","route":"disciplinary-actions","permissions":["disciplinary-actions","discipline","*"]},
+    {"id":"written-warnings","label":"Written Warnings","route":"written-warnings","permissions":["written-warnings","discipline","*"]},
+    {"id":"suspension","label":"Suspension Records","route":"suspension","permissions":["suspension","discipline","*"]},
+    {"id":"termination","label":"Termination Records","route":"termination","permissions":["termination","discipline","*"]},
+    {"id":"case-history","label":"Case History","route":"case-history","permissions":["case-history","discipline","*"]},
+    {"id":"grievance","label":"Grievance Management","route":"grievance","permissions":["grievance","discipline","*"]}
   ]},
-  {"id":"health-safety","label":"Health, Safety & Wellness","icon":"🏥","permissions":["health.view","*"],"children":[
-    {"id":"medical-records","label":"Medical Records","route":"medical-records","permissions":["health.view","*"]},
-    {"id":"company-clinics","label":"Company Clinics","route":"company-clinics","permissions":["health.manage","*"]},
-    {"id":"accident-reports","label":"Accident Reports","route":"accident-reports","permissions":["health.view","*"]},
-    {"id":"safety-training","label":"Safety Training","route":"safety-training","permissions":["health.view","*"]},
-    {"id":"covid-declarations","label":"COVID / Health Declarations","route":"covid-declarations","permissions":["health.view","*"]},
-    {"id":"insurance","label":"Insurance Management","route":"insurance","permissions":["health.manage","*"]}
+  {"id":"health-safety","label":"Health, Safety & Wellness","icon":"🏥","permissions":["health-safety","*"],"children":[
+    {"id":"medical-records","label":"Medical Records","route":"medical-records","permissions":["medical-records","health-safety","*"]},
+    {"id":"company-clinics","label":"Company Clinics","route":"company-clinics","permissions":["company-clinics","health-safety","*"]},
+    {"id":"accident-reports","label":"Accident Reports","route":"accident-reports","permissions":["accident-reports","health-safety","*"]},
+    {"id":"safety-training","label":"Safety Training","route":"safety-training","permissions":["safety-training","health-safety","*"]},
+    {"id":"covid-declarations","label":"COVID / Health Declarations","route":"covid-declarations","permissions":["covid-declarations","health-safety","*"]},
+    {"id":"insurance","label":"Insurance Management","route":"insurance","permissions":["insurance","health-safety","*"]}
   ]},
-  {"id":"documents","label":"Document Management","icon":"📑","permissions":["documents.view","*"],"children":[
-    {"id":"employee-files","label":"Employee Files","route":"employee-files","permissions":["documents.view","*"]},
-    {"id":"company-policies","label":"Company Policies","route":"company-policies","permissions":["documents.view","*"]},
-    {"id":"contracts-agreements","label":"Contracts & Agreements","route":"contracts-agreements","permissions":["documents.view","*"]},
-    {"id":"templates","label":"Templates (Forms, Memos)","route":"templates","permissions":["documents.manage","*"]},
-    {"id":"version-control","label":"Version Control","route":"version-control","permissions":["documents.manage","*"]},
-    {"id":"access-permissions","label":"Access Permissions","route":"access-permissions","permissions":["documents.manage","*"]}
+  {"id":"documents","label":"Document Management","icon":"📑","permissions":["documents","*"],"children":[
+    {"id":"employee-files","label":"Employee Files","route":"employee-files","permissions":["employee-files","documents","*"]},
+    {"id":"company-policies","label":"Company Policies","route":"company-policies","permissions":["company-policies","documents","*"]},
+    {"id":"contracts-agreements","label":"Contracts & Agreements","route":"contracts-agreements","permissions":["contracts-agreements","documents","*"]},
+    {"id":"templates","label":"Templates (Forms, Memos)","route":"templates","permissions":["templates","documents","*"]},
+    {"id":"version-control","label":"Version Control","route":"version-control","permissions":["version-control","documents","*"]},
+    {"id":"access-permissions","label":"Access Permissions","route":"access-permissions","permissions":["access-permissions","documents","*"]}
   ]},
-  {"id":"user-access","label":"User & Access Control","icon":"🔐","permissions":["users.view","*"],"children":[
-    {"id":"user-accounts","label":"User Accounts","route":"user-accounts","permissions":["users.manage","*"]},
-    {"id":"role-management","label":"Role Management","route":"role-management","permissions":["roles.manage","*"]},
-    {"id":"permission-matrix","label":"Permission Matrix","route":"permission-matrix","permissions":["roles.manage","*"]},
-    {"id":"audit-logs","label":"Audit Logs","route":"audit-logs","permissions":["audit.view","*"]},
-    {"id":"login-history","label":"Login History","route":"login-history","permissions":["audit.view","*"]},
-    {"id":"session-management","label":"Session Management","route":"session-management","permissions":["users.manage","*"]}
+  {"id":"user-access","label":"User & Access Control","icon":"🔐","permissions":["user-access","*"],"children":[
+    {"id":"user-accounts","label":"User Accounts","route":"user-accounts","permissions":["user-accounts","user-access","*"]},
+    {"id":"role-management","label":"Role Management","route":"role-management","permissions":["role-management","user-access","*"]},
+    {"id":"permission-matrix","label":"Permission Matrix","route":"permission-matrix","permissions":["permission-matrix","user-access","*"]},
+    {"id":"audit-logs","label":"Audit Logs","route":"audit-logs","permissions":["audit-logs","user-access","*"]},
+    {"id":"login-history","label":"Login History","route":"login-history","permissions":["login-history","user-access","*"]},
+    {"id":"session-management","label":"Session Management","route":"session-management","permissions":["session-management","user-access","*"]}
   ]},
-  {"id":"system-config","label":"System Configuration","icon":"⚙️","permissions":["config.view","*"],"children":[
-    {"id":"company-profile","label":"Company Profile","route":"company-profile","permissions":["config.manage","*"]},
-    {"id":"work-schedules","label":"Work Schedules","route":"work-schedules","permissions":["config.manage","*"]},
-    {"id":"holiday-setup","label":"Holiday Setup (PH Holidays)","route":"holiday-setup","permissions":["config.manage","*"]},
-    {"id":"salary-grades","label":"Salary Grades","route":"salary-grades","permissions":["config.manage","*"]},
-    {"id":"approval-workflows","label":"Approval Workflows","route":"approval-workflows","permissions":["config.manage","*"]},
-    {"id":"notification-settings","label":"Notification Settings","route":"notification-settings","permissions":["config.manage","*"]},
-    {"id":"email-sms","label":"Email / SMS Integration","route":"email-sms","permissions":["config.manage","*"]}
+  {"id":"system-config","label":"System Configuration","icon":"⚙️","permissions":["system-config","*"],"children":[
+    {"id":"company-profile","label":"Company Profile","route":"company-profile","permissions":["company-profile","system-config","*"]},
+    {"id":"work-schedules","label":"Work Schedules","route":"work-schedules","permissions":["work-schedules","system-config","*"]},
+    {"id":"holiday-setup","label":"Holiday Setup (PH Holidays)","route":"holiday-setup","permissions":["holiday-setup","system-config","*"]},
+    {"id":"salary-grades","label":"Salary Grades","route":"salary-grades","permissions":["salary-grades","system-config","*"]},
+    {"id":"approval-workflows","label":"Approval Workflows","route":"approval-workflows","permissions":["approval-workflows","system-config","*"]},
+    {"id":"notification-settings","label":"Notification Settings","route":"notification-settings","permissions":["notification-settings","system-config","*"]},
+    {"id":"email-sms","label":"Email / SMS Integration","route":"email-sms","permissions":["email-sms","system-config","*"]}
   ]},
-  {"id":"reports","label":"Reports & Analytics","icon":"📈","permissions":["reports.view","*"],"children":[
-    {"id":"hr-analytics","label":"HR Analytics Dashboard","route":"hr-analytics","permissions":["reports.view","*"]},
-    {"id":"custom-report","label":"Custom Report Builder","route":"custom-report","permissions":["reports.manage","*"]},
-    {"id":"export-reports","label":"Export (PDF, Excel, CSV)","route":"export-reports","permissions":["reports.view","*"]},
-    {"id":"scheduled-reports","label":"Scheduled Reports","route":"scheduled-reports","permissions":["reports.manage","*"]},
-    {"id":"compliance-reports","label":"Compliance Reports","route":"compliance-reports","permissions":["reports.view","*"]}
+  {"id":"reports","label":"Reports & Analytics","icon":"📈","permissions":["reports","*"],"children":[
+    {"id":"hr-analytics","label":"HR Analytics Dashboard","route":"hr-analytics","permissions":["hr-analytics","reports","*"]},
+    {"id":"custom-report","label":"Custom Report Builder","route":"custom-report","permissions":["custom-report","reports","*"]},
+    {"id":"export-reports","label":"Export (PDF, Excel, CSV)","route":"export-reports","permissions":["export-reports","reports","*"]},
+    {"id":"scheduled-reports","label":"Scheduled Reports","route":"scheduled-reports","permissions":["scheduled-reports","reports","*"]},
+    {"id":"compliance-reports","label":"Compliance Reports","route":"compliance-reports","permissions":["compliance-reports","reports","*"]}
   ]},
-  {"id":"integrations","label":"Integrations","icon":"🔗","permissions":["integrations.view","*"],"children":[
-    {"id":"biometric","label":"Biometric Devices","route":"biometric","permissions":["integrations.manage","*"]},
-    {"id":"accounting","label":"Accounting System","route":"accounting","permissions":["integrations.manage","*"]},
-    {"id":"gov-portals","label":"Government Portals","route":"gov-portals","permissions":["integrations.manage","*"]},
-    {"id":"bank-apis","label":"Bank Payroll APIs","route":"bank-apis","permissions":["integrations.manage","*"]},
-    {"id":"email-sms-gateways","label":"Email / SMS Gateways","route":"email-sms-gateways","permissions":["integrations.manage","*"]}
+  {"id":"integrations","label":"Integrations","icon":"🔗","permissions":["integrations","*"],"children":[
+    {"id":"biometric","label":"Biometric Devices","route":"biometric","permissions":["biometric","integrations","*"]},
+    {"id":"accounting","label":"Accounting System","route":"accounting","permissions":["accounting","integrations","*"]},
+    {"id":"gov-portals","label":"Government Portals","route":"gov-portals","permissions":["gov-portals","integrations","*"]},
+    {"id":"bank-apis","label":"Bank Payroll APIs","route":"bank-apis","permissions":["bank-apis","integrations","*"]},
+    {"id":"email-sms-gateways","label":"Email / SMS Gateways","route":"email-sms-gateways","permissions":["email-sms-gateways","integrations","*"]}
   ]},
-  {"id":"ess","label":"Self-Service Portal (ESS)","icon":"🧾","permissions":["ess.view","*"],"children":[
-    {"id":"ess-profile","label":"View Profile","route":"ess-profile","permissions":["ess.view","*"]},
-    {"id":"ess-personal-info","label":"Update Personal Info","route":"ess-personal-info","permissions":["ess.view","*"]},
-    {"id":"ess-payslips","label":"View Payslips","route":"ess-payslips","permissions":["ess.view","*"]},
-    {"id":"ess-leave-ot","label":"Apply Leave / Overtime","route":"ess-leave-ot","permissions":["ess.view","*"]},
-    {"id":"ess-attendance","label":"Attendance Logs","route":"ess-attendance","permissions":["ess.view","*"]},
-    {"id":"ess-certificates","label":"Download Certificates","route":"ess-certificates","permissions":["ess.view","*"]},
-    {"id":"ess-requests","label":"HR Requests & Tickets","route":"ess-requests","permissions":["ess.view","*"]}
+  {"id":"ess","label":"Self-Service Portal (ESS)","icon":"🧾","permissions":["ess","*"],"children":[
+    {"id":"ess-profile","label":"View Profile","route":"ess-profile","permissions":["ess-profile","ess","*"]},
+    {"id":"ess-personal-info","label":"Update Personal Info","route":"ess-personal-info","permissions":["ess-personal-info","ess","*"]},
+    {"id":"ess-payslips","label":"View Payslips","route":"ess-payslips","permissions":["ess-payslips","ess","*"]},
+    {"id":"ess-leave-ot","label":"Apply Leave / Overtime","route":"ess-leave-ot","permissions":["ess-leave-ot","ess","*"]},
+    {"id":"ess-attendance","label":"Attendance Logs","route":"ess-attendance","permissions":["ess-attendance","ess","*"]},
+    {"id":"ess-certificates","label":"Download Certificates","route":"ess-certificates","permissions":["ess-certificates","ess","*"]},
+    {"id":"ess-requests","label":"HR Requests & Tickets","route":"ess-requests","permissions":["ess-requests","ess","*"]}
   ]},
-  {"id":"help","label":"Help & Support","icon":"🆘","permissions":["help.view","*"],"children":[
-    {"id":"knowledge-base","label":"Knowledge Base","route":"knowledge-base","permissions":["help.view","*"]},
-    {"id":"faq","label":"FAQs","route":"faq","permissions":["help.view","*"]},
-    {"id":"ticketing","label":"Ticketing System","route":"ticketing","permissions":["help.view","*"]},
-    {"id":"announcements","label":"System Announcements","route":"announcements","permissions":["help.view","*"]},
-    {"id":"user-guide","label":"User Guide","route":"user-guide","permissions":["help.view","*"]}
+  {"id":"help","label":"Help & Support","icon":"🆘","permissions":["help","*"],"children":[
+    {"id":"knowledge-base","label":"Knowledge Base","route":"knowledge-base","permissions":["knowledge-base","help","*"]},
+    {"id":"faq","label":"FAQs","route":"faq","permissions":["faq","help","*"]},
+    {"id":"ticketing","label":"Ticketing System","route":"ticketing","permissions":["ticketing","help","*"]},
+    {"id":"announcements","label":"System Announcements","route":"announcements","permissions":["announcements","help","*"]},
+    {"id":"user-guide","label":"User Guide","route":"user-guide","permissions":["user-guide","help","*"]}
   ]},
-  {"id":"audit-compliance","label":"Audit & Compliance","icon":"🔍","permissions":["audit.view","*"],"children":[
-    {"id":"data-privacy","label":"Data Privacy Compliance (PH DPA)","route":"data-privacy","permissions":["audit.manage","*"]},
-    {"id":"change-logs","label":"Change Logs","route":"change-logs","permissions":["audit.view","*"]},
-    {"id":"activity-tracking","label":"Activity Tracking","route":"activity-tracking","permissions":["audit.view","*"]},
-    {"id":"data-retention","label":"Data Retention Policies","route":"data-retention","permissions":["audit.manage","*"]},
-    {"id":"access-reviews","label":"Access Reviews","route":"access-reviews","permissions":["audit.manage","*"]}
+  {"id":"audit-compliance","label":"Audit & Compliance","icon":"🔍","permissions":["audit-compliance","*"],"children":[
+    {"id":"data-privacy","label":"Data Privacy Compliance (PH DPA)","route":"data-privacy","permissions":["data-privacy","audit-compliance","*"]},
+    {"id":"change-logs","label":"Change Logs","route":"change-logs","permissions":["change-logs","audit-compliance","*"]},
+    {"id":"activity-tracking","label":"Activity Tracking","route":"activity-tracking","permissions":["activity-tracking","audit-compliance","*"]},
+    {"id":"data-retention","label":"Data Retention Policies","route":"data-retention","permissions":["data-retention","audit-compliance","*"]},
+    {"id":"access-reviews","label":"Access Reviews","route":"access-reviews","permissions":["access-reviews","audit-compliance","*"]}
   ]}
 ]

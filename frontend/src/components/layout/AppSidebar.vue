@@ -53,6 +53,7 @@
                   :to="resolveRoute(child)"
                   class="block rounded-lg px-2 py-2 text-sm text-slate-400 hover:bg-slate-800/70 hover:text-white"
                   active-class="!bg-primary-600/20 !text-primary-300 border-l-2 border-primary-500 -ml-[2px] pl-[10px]"
+                  :class="{ '!bg-primary-600/20 !text-primary-300 border-l-2 border-primary-500 -ml-[2px] pl-[10px]': isChildActive(child) }"
                 >
                   {{ child.label }}
                 </router-link>
@@ -82,30 +83,62 @@
 
 <script setup>
 import { computed, ref } from 'vue'
+import { useRoute } from 'vue-router'
 import { useMenu } from '@/composables/useMenu'
 import { useMenuStore } from '@/stores/menu'
 
+const route = useRoute()
 const { menus } = useMenu()
 const menuStore = useMenuStore()
 const collapsed = computed({
   get: () => menuStore.sidebarCollapsed,
   set: (v) => { menuStore.sidebarCollapsed = v },
 })
-const openGroups = ref(new Set(['dashboard', 'employee-management']))
+const openGroups = ref(new Set())
+/** Groups the user has explicitly collapsed (so we don't re-open them just because current route is inside). */
+const closedByUser = ref(new Set())
+
+/** Parent menu id that contains the current route (so we keep it expanded when on a submenu). */
+const currentRouteParentId = computed(() => {
+  const name = route.name
+  if (!name) return null
+  for (const item of menus.value) {
+    if (!item.children?.length) continue
+    const hasActiveChild = item.children.some(
+      (c) => (c.route || c.id) === name
+    )
+    if (hasActiveChild) return item.id
+  }
+  return null
+})
 
 function isGroupOpen(id) {
-  return openGroups.value.has(id)
+  if (closedByUser.value.has(id)) return false
+  return openGroups.value.has(id) || currentRouteParentId.value === id
 }
 
 function toggleGroup(id) {
-  const next = new Set(openGroups.value)
-  if (next.has(id)) next.delete(id)
-  else next.add(id)
-  openGroups.value = next
+  const currentlyOpen = isGroupOpen(id)
+  if (currentlyOpen) {
+    closedByUser.value = new Set(closedByUser.value).add(id)
+  } else {
+    const nextClosed = new Set(closedByUser.value)
+    nextClosed.delete(id)
+    closedByUser.value = nextClosed
+    openGroups.value = new Set(openGroups.value).add(id)
+  }
 }
 
 function resolveRoute(item) {
   const name = item.route || item.id
   return { name: name, params: {} }
+}
+
+/** True when current route is this submenu or a sub-route (e.g. user-accounts-edit under User Accounts). */
+const isChildActive = (child) => {
+  const name = route.name
+  if (!name) return false
+  const childRoute = child.route || child.id
+  return name === childRoute || (typeof name === 'string' && name.startsWith(childRoute + '-'))
 }
 </script>
